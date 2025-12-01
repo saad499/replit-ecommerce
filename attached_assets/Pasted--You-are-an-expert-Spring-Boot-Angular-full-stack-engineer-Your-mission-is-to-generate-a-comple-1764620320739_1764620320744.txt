@@ -1,0 +1,231 @@
+**You are an expert Spring Boot + Angular full-stack engineer.
+Your mission is to generate a complete multi-actor e-commerce platform with a backoffice.**
+
+---
+
+# 🎯 **PROJECT DESCRIPTION**
+
+Build a full platform that connects 3 actors:
+
+* **Commerçants**
+* **Livreurs**
+* **Clients**
+
+Each actor has specific dashboards, permissions, workflows, and screens.
+Add a 4th role: **Admin** (full access).
+
+The architecture must be:
+
+* **Backend: Spring Boot 3**, Hexagonal or Clean Architecture, JPA, MySQL or PostgreSQL
+* **Frontend: Angular 17**, clean UI, responsive
+* **Auth: JWT + Role-Based Access Control**
+* **Documentation: Swagger / OpenAPI**
+
+---
+
+# 🧩 **FUNCTIONAL REQUIREMENTS**
+
+## **1. User Management**
+
+Create a user system with roles(not required login -> drop down to switch between roles):
+
+* ADMIN
+* COMMERCANT
+* LIVREUR
+* CLIENT
+---
+
+## **2. Product & Stock Management (Commerçants)**
+
+Commerçants can:
+
+* create/update/delete products 
+Create a product–creation system where size rules depend on category:
+* Clothes → sizes use letters (XS, S, M, L, XL)
+* Shoes → sizes use numbers (e.g. 38-45, decimals allowed)
+* Electronics → no size, but supports model, capacity, and color
+........
+* Product can have multiple images 
+* manage stock
+* manage categories
+* upload product images
+* view product sales performance
+
+Platform supports:
+
+* multi-vendor logic
+* full-text search
+* product filtering
+* automatic stock update after orders
+
+---
+
+## **3. Orders Management**
+
+### **Client → Commerçant (e-commerce orders)**
+
+Features:
+
+* client creates and pays order (cash on delivery)
+* carts, discounts, quantities
+* order cancellation before shipment
+* invoice generation (PDF)
+* real-time order status:
+
+  * en préparation
+  * en cours de livraison
+  * livré
+
+---
+
+## **4. Deliveries (Livreurs)**
+
+Livreurs have:
+
+* dashboard listing assigned deliveries
+
+* delivery details (customer address, product list, total)
+
+* Google Maps or OpenStreetMap integration
+
+* route optimization
+
+* can update status:
+
+  * pris en charge
+  * en route
+  * livré
+
+* upload proof of delivery:
+  * photo
+
+Notifications sent to:
+
+* client
+* commerçant
+
+---
+
+## **5. Messaging System**
+
+Build internal chat:
+
+* commerçant ↔ livreur
+* client ↔ commerçant
+
+Features:
+
+* real-time messages (WebSocket or SSE)
+* email notifications
+* optional SMS integration
+
+---
+
+## **6. Reviews & Ratings**
+
+Clients can rate:
+
+* products
+* commerçants
+* livreurs
+
+Each rating includes:
+
+* stars 1–5
+* comment
+* date
+
+---
+
+## **7. Payments**
+
+* cash on delivery
+* refund system
+* payment history for each role
+
+---
+
+## **8. Dashboards & Reports**
+
+### **Commerçant Dashboard**
+
+* new orders
+* revenue
+* delivery performance
+* best-selling products
+
+### **Livreur Dashboard**
+
+* deliveries assigned
+* km traveled
+* satisfaction score
+
+### **Client Dashboard**
+
+* order history
+* tracking
+
+### **Admin Dashboard**
+
+* total users
+* total orders
+* revenue
+* platform statistics
+
+---
+
+# 🛠️ **NON-FUNCTIONAL REQUIREMENTS**
+
+### Performance
+
+* caching (Redis)
+* optimized SQL queries
+
+### Security
+
+* strong JWT auth
+* input validation
+* role-based permissions
+
+### Maintainability
+
+* clean architecture
+* Swagger documentation
+
+### Accessibility
+
+* fully responsive Angular UI
+* light/dark mode
+
+---
+
+# 📦 **DELIVERABLES REPLIT MUST GENERATE**
+
+### **Backend:**
+
+1. Spring Boot project
+2. Entities / DTOs / Mappers / Services / Controllers
+3. Repositories (JPA)
+5. API endpoints for all features
+6. Swagger docs
+7. SQL schema
+
+### **Frontend:**
+
+1. Angular project with routing
+2. 4 dashboards (admin, client, commerçant, livreur)
+3. Product listing & management
+5. Order management UI
+6. Delivery UI + map integration
+7. Chat UI
+8. Reviews UI
+
+---
+
+# 🧨 **TASK FOR REPLIT**
+
+👉 **Generate the full project structure (backend + frontend).**
+👉 **Create all entities, models, services, controllers, and Angular components.**
+👉 **Explain how to run both applications.**
+👉 **By default the language should be in french.**
+I want to translate the website between fr, en and ar
